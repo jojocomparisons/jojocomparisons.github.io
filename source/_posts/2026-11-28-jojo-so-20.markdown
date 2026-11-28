@@ -1,0 +1,105 @@
+---
+layout: post
+title: "Stone Ocean #20 - F.F. - The Witness"
+date: 2026-11-28 09:20:55 +0000
+comments: true
+categories: so
+---
+
+{% img center /images/SO20/20header.jpg %}
+<!-- more -->
+
+Hello hello, good friends! Welcome back. I can't believe we're almost at the end of this SBR cours... I hope they tell us when the next episodes are coming, instead of leaving us in the lurch with a vague "coming 2027"! Anyhow... Today we're going to take a look at Stone Ocean #20 - "F.F. - The Witness". Not much to witness today, but witness we shall nonetheless!
+
+<br>
+
+Let's get to it!
+
+<br>
+
+- Today's episode only has two improvements in the Blu-Rays - two brighter scenes. Here's the first...:
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO20/01 - brighter 1.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO20/01 - brighter 1.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO20/tv-15290-1090px.jpg"
+ data-srcset="./../images/SO20/tv-15290-512px.jpg 512w,
+ ./../images/SO20/tv-15290-768px.jpg 768w,
+ ./../images/SO20/tv-15290-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO20/bd-15290-1090px.jpg"
+ data-srcset="./../images/SO20/bd-15290-512px.jpg 512w,
+ ./../images/SO20/bd-15290-768px.jpg 768w,
+ ./../images/SO20/bd-15290-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO20/tv-15329-1090px.jpg"
+ data-srcset="./../images/SO20/tv-15329-512px.jpg 512w,
+ ./../images/SO20/tv-15329-768px.jpg 768w,
+ ./../images/SO20/tv-15329-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO20/bd-15329-1090px.jpg"
+ data-srcset="./../images/SO20/bd-15329-512px.jpg 512w,
+ ./../images/SO20/bd-15329-768px.jpg 768w,
+ ./../images/SO20/bd-15329-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+- Aaaand here's the second:
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO20/02 - brighter 2.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO20/02 - brighter 2.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO20/tv-29935-1090px.jpg"
+ data-srcset="./../images/SO20/tv-29935-512px.jpg 512w,
+ ./../images/SO20/tv-29935-768px.jpg 768w,
+ ./../images/SO20/tv-29935-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO20/bd-29935-1090px.jpg"
+ data-srcset="./../images/SO20/bd-29935-512px.jpg 512w,
+ ./../images/SO20/bd-29935-768px.jpg 768w,
+ ./../images/SO20/bd-29935-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+And this concludes today's very short comparison! Speaking of almost being at the end of the cours... We're also almost at the end of this Stone Ocean cours! Sort of - only 4 episodes left. Time really flies when you only have to spend a few minutes writing each post, huh? At this point I'm not expecting anything for the remaining Stone Ocean episodes - I just hope that each one will at least have a brighter shot or a brighter and sharper punch rush, so I'll have literally anything to talk about. In any case...
+
+<br>
+
+See you next time!
+
+<br>
+
+{% img center /images/tobecontinued.png %}

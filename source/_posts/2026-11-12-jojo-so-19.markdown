@@ -87,7 +87,7 @@ Anyhow, let's take a look!
 
 <br>
 
-- And the second brighter and sharper sequence in this very brief shot of F.F. summoning their plankton finger gun thingy:
+- And the second brighter and sharper sequence is this very brief shot of F.F. summoning their plankton finger gun thingy:
 
 <video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
   <source src="./../videos/SO19/02 - plankton goes boom.webm" type='video/webm; codecs="vp8, vorbis"'>
