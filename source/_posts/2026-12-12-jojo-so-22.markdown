@@ -1,0 +1,316 @@
+---
+layout: post
+title: "Stone Ocean #22 - Time for Heaven - New Moon! New Priest!"
+date: 2026-12-12 17:02:45 +0000
+comments: true
+categories: so
+---
+
+{% img center /images/SO22/22header.jpg %}
+<!-- more -->
+
+<br>
+
+Hello hello, good peeps! Welcome back. Today we're going to take a look at episode #22 for Stone Ocean - "Time for Heaven - New Moon! New Priest!". Not the most svelte of titles, but what can ya do! In any case, today we have a fair amount of brighter and sharper animations to go through, so let's get going, shall we?
+
+<br>
+
+- Today we have a buffet of Stone Free punch rushes, but let's start easy with the only one which is *just brighter* (and not sharper):
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO22/01 - brighter.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO22/01 - brighter.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-20911-1090px.jpg"
+ data-srcset="./../images/SO22/tv-20911-512px.jpg 512w,
+ ./../images/SO22/tv-20911-768px.jpg 768w,
+ ./../images/SO22/tv-20911-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-20911-1090px.jpg"
+ data-srcset="./../images/SO22/bd-20911-512px.jpg 512w,
+ ./../images/SO22/bd-20911-768px.jpg 768w,
+ ./../images/SO22/bd-20911-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-20990-1090px.jpg"
+ data-srcset="./../images/SO22/tv-20990-512px.jpg 512w,
+ ./../images/SO22/tv-20990-768px.jpg 768w,
+ ./../images/SO22/tv-20990-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-20990-1090px.jpg"
+ data-srcset="./../images/SO22/bd-20990-512px.jpg 512w,
+ ./../images/SO22/bd-20990-768px.jpg 768w,
+ ./../images/SO22/bd-20990-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+- Aaand let's now move on with the rest of the punch rushes, which are now looking nice and sharp for our eyes:
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO22/02 - brighter and sharper 1.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO22/02 - brighter and sharper 1.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21005-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21005-512px.jpg 512w,
+ ./../images/SO22/tv-21005-768px.jpg 768w,
+ ./../images/SO22/tv-21005-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21005-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21005-512px.jpg 512w,
+ ./../images/SO22/bd-21005-768px.jpg 768w,
+ ./../images/SO22/bd-21005-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21145-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21145-512px.jpg 512w,
+ ./../images/SO22/tv-21145-768px.jpg 768w,
+ ./../images/SO22/tv-21145-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21145-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21145-512px.jpg 512w,
+ ./../images/SO22/bd-21145-768px.jpg 768w,
+ ./../images/SO22/bd-21145-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+- Here we have two (very cool) shots which are more focused on Stone Free and Jolyne:
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO22/03 - brighter and sharper 2.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO22/03 - brighter and sharper 2.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21160-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21160-512px.jpg 512w,
+ ./../images/SO22/tv-21160-768px.jpg 768w,
+ ./../images/SO22/tv-21160-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21160-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21160-512px.jpg 512w,
+ ./../images/SO22/bd-21160-768px.jpg 768w,
+ ./../images/SO22/bd-21160-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21265-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21265-512px.jpg 512w,
+ ./../images/SO22/tv-21265-768px.jpg 768w,
+ ./../images/SO22/tv-21265-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21265-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21265-512px.jpg 512w,
+ ./../images/SO22/bd-21265-768px.jpg 768w,
+ ./../images/SO22/bd-21265-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO22/04 - brighter and sharper 3.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO22/04 - brighter and sharper 3.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21275-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21275-512px.jpg 512w,
+ ./../images/SO22/tv-21275-768px.jpg 768w,
+ ./../images/SO22/tv-21275-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21275-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21275-512px.jpg 512w,
+ ./../images/SO22/bd-21275-768px.jpg 768w,
+ ./../images/SO22/bd-21275-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21393-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21393-512px.jpg 512w,
+ ./../images/SO22/tv-21393-768px.jpg 768w,
+ ./../images/SO22/tv-21393-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21393-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21393-512px.jpg 512w,
+ ./../images/SO22/bd-21393-768px.jpg 768w,
+ ./../images/SO22/bd-21393-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+- While these two last shot focus more on Pucci getting pummeled like he rightfully deserves:
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO22/05 - brighter and sharper 4.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO22/05 - brighter and sharper 4.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21455-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21455-512px.jpg 512w,
+ ./../images/SO22/tv-21455-768px.jpg 768w,
+ ./../images/SO22/tv-21455-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21455-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21455-512px.jpg 512w,
+ ./../images/SO22/bd-21455-768px.jpg 768w,
+ ./../images/SO22/bd-21455-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-21685-1090px.jpg"
+ data-srcset="./../images/SO22/tv-21685-512px.jpg 512w,
+ ./../images/SO22/tv-21685-768px.jpg 768w,
+ ./../images/SO22/tv-21685-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-21685-1090px.jpg"
+ data-srcset="./../images/SO22/bd-21685-512px.jpg 512w,
+ ./../images/SO22/bd-21685-768px.jpg 768w,
+ ./../images/SO22/bd-21685-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<video class='lazyload' playsinline nocontrols muted data-autoplay preload='none' loop data-poster='./../images/loadingvideo.jpg'>
+  <source src="./../videos/SO22/06 - brighter and sharper 5.webm" type='video/webm; codecs="vp8, vorbis"'>
+  <source src="./../videos/SO22/06 - brighter and sharper 5.mp4" type='video/mp4; codecs=avc1.42E01E,mp4a.40.2'>
+</video>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-23700-1090px.jpg"
+ data-srcset="./../images/SO22/tv-23700-512px.jpg 512w,
+ ./../images/SO22/tv-23700-768px.jpg 768w,
+ ./../images/SO22/tv-23700-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-23700-1090px.jpg"
+ data-srcset="./../images/SO22/bd-23700-512px.jpg 512w,
+ ./../images/SO22/bd-23700-768px.jpg 768w,
+ ./../images/SO22/bd-23700-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+<div id="container1" class="twentytwenty-container">
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/tv-23790-1090px.jpg"
+ data-srcset="./../images/SO22/tv-23790-512px.jpg 512w,
+ ./../images/SO22/tv-23790-768px.jpg 768w,
+ ./../images/SO22/tv-23790-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+ <img width="100%" height="100%" class="lazyload" src="./../images/loading.jpg"
+ data-src="./../images/SO22/bd-23790-1090px.jpg"
+ data-srcset="./../images/SO22/bd-23790-512px.jpg 512w,
+ ./../images/SO22/bd-23790-768px.jpg 768w,
+ ./../images/SO22/bd-23790-1090px.jpg 1090w"
+ sizes="(min-width: 1218px) 1090px,
+ (min-width: 768px) 87vw,
+ 89vw" />
+</div>
+
+<br>
+
+Aaaand that concludes today's very punchy comparison. I'm glad I had something of interest to show in episode #22, so I could bundle it together with #21! In any case, I hope you had a good time looking at these brighter and sharper frames, and I'll see y'all next time. We're almost at the end of the cours!
+
+<br>
+
+Byeee!
+
+<br>
+
+{% img center /images/tobecontinued.png %}
